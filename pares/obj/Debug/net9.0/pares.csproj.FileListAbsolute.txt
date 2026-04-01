@@ -1,0 +1,14 @@
+C:\Users\tarde.cetafest\source\repos\pares\pares\bin\Debug\net9.0\pares.exe
+C:\Users\tarde.cetafest\source\repos\pares\pares\bin\Debug\net9.0\pares.deps.json
+C:\Users\tarde.cetafest\source\repos\pares\pares\bin\Debug\net9.0\pares.runtimeconfig.json
+C:\Users\tarde.cetafest\source\repos\pares\pares\bin\Debug\net9.0\pares.dll
+C:\Users\tarde.cetafest\source\repos\pares\pares\bin\Debug\net9.0\pares.pdb
+C:\Users\tarde.cetafest\source\repos\pares\pares\obj\Debug\net9.0\pares.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tarde.cetafest\source\repos\pares\pares\obj\Debug\net9.0\pares.AssemblyInfoInputs.cache
+C:\Users\tarde.cetafest\source\repos\pares\pares\obj\Debug\net9.0\pares.AssemblyInfo.cs
+C:\Users\tarde.cetafest\source\repos\pares\pares\obj\Debug\net9.0\pares.csproj.CoreCompileInputs.cache
+C:\Users\tarde.cetafest\source\repos\pares\pares\obj\Debug\net9.0\pares.dll
+C:\Users\tarde.cetafest\source\repos\pares\pares\obj\Debug\net9.0\refint\pares.dll
+C:\Users\tarde.cetafest\source\repos\pares\pares\obj\Debug\net9.0\pares.pdb
+C:\Users\tarde.cetafest\source\repos\pares\pares\obj\Debug\net9.0\pares.genruntimeconfig.cache
+C:\Users\tarde.cetafest\source\repos\pares\pares\obj\Debug\net9.0\ref\pares.dll

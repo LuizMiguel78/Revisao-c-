@@ -1,0 +1,14 @@
+C:\Users\tarde.cetafest\source\repos\pares\fatorial\bin\Debug\net9.0\fatorial.exe
+C:\Users\tarde.cetafest\source\repos\pares\fatorial\bin\Debug\net9.0\fatorial.deps.json
+C:\Users\tarde.cetafest\source\repos\pares\fatorial\bin\Debug\net9.0\fatorial.runtimeconfig.json
+C:\Users\tarde.cetafest\source\repos\pares\fatorial\bin\Debug\net9.0\fatorial.dll
+C:\Users\tarde.cetafest\source\repos\pares\fatorial\bin\Debug\net9.0\fatorial.pdb
+C:\Users\tarde.cetafest\source\repos\pares\fatorial\obj\Debug\net9.0\fatorial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tarde.cetafest\source\repos\pares\fatorial\obj\Debug\net9.0\fatorial.AssemblyInfoInputs.cache
+C:\Users\tarde.cetafest\source\repos\pares\fatorial\obj\Debug\net9.0\fatorial.AssemblyInfo.cs
+C:\Users\tarde.cetafest\source\repos\pares\fatorial\obj\Debug\net9.0\fatorial.csproj.CoreCompileInputs.cache
+C:\Users\tarde.cetafest\source\repos\pares\fatorial\obj\Debug\net9.0\fatorial.dll
+C:\Users\tarde.cetafest\source\repos\pares\fatorial\obj\Debug\net9.0\refint\fatorial.dll
+C:\Users\tarde.cetafest\source\repos\pares\fatorial\obj\Debug\net9.0\fatorial.pdb
+C:\Users\tarde.cetafest\source\repos\pares\fatorial\obj\Debug\net9.0\fatorial.genruntimeconfig.cache
+C:\Users\tarde.cetafest\source\repos\pares\fatorial\obj\Debug\net9.0\ref\fatorial.dll

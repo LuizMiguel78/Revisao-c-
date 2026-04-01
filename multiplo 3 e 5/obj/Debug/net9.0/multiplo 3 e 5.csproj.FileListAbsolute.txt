@@ -1,0 +1,14 @@
+C:\Users\tarde.cetafest\source\repos\pares\multiplo 3 e 5\bin\Debug\net9.0\multiplo 3 e 5.exe
+C:\Users\tarde.cetafest\source\repos\pares\multiplo 3 e 5\bin\Debug\net9.0\multiplo 3 e 5.deps.json
+C:\Users\tarde.cetafest\source\repos\pares\multiplo 3 e 5\bin\Debug\net9.0\multiplo 3 e 5.runtimeconfig.json
+C:\Users\tarde.cetafest\source\repos\pares\multiplo 3 e 5\bin\Debug\net9.0\multiplo 3 e 5.dll
+C:\Users\tarde.cetafest\source\repos\pares\multiplo 3 e 5\bin\Debug\net9.0\multiplo 3 e 5.pdb
+C:\Users\tarde.cetafest\source\repos\pares\multiplo 3 e 5\obj\Debug\net9.0\multiplo 3 e 5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tarde.cetafest\source\repos\pares\multiplo 3 e 5\obj\Debug\net9.0\multiplo 3 e 5.AssemblyInfoInputs.cache
+C:\Users\tarde.cetafest\source\repos\pares\multiplo 3 e 5\obj\Debug\net9.0\multiplo 3 e 5.AssemblyInfo.cs
+C:\Users\tarde.cetafest\source\repos\pares\multiplo 3 e 5\obj\Debug\net9.0\multiplo 3 e 5.csproj.CoreCompileInputs.cache
+C:\Users\tarde.cetafest\source\repos\pares\multiplo 3 e 5\obj\Debug\net9.0\multiplo 3 e 5.dll
+C:\Users\tarde.cetafest\source\repos\pares\multiplo 3 e 5\obj\Debug\net9.0\refint\multiplo 3 e 5.dll
+C:\Users\tarde.cetafest\source\repos\pares\multiplo 3 e 5\obj\Debug\net9.0\multiplo 3 e 5.pdb
+C:\Users\tarde.cetafest\source\repos\pares\multiplo 3 e 5\obj\Debug\net9.0\multiplo 3 e 5.genruntimeconfig.cache
+C:\Users\tarde.cetafest\source\repos\pares\multiplo 3 e 5\obj\Debug\net9.0\ref\multiplo 3 e 5.dll

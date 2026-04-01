@@ -1,0 +1,14 @@
+C:\Users\tarde.cetafest\source\repos\pares\Soma intervalo\bin\Debug\net9.0\Soma intervalo.exe
+C:\Users\tarde.cetafest\source\repos\pares\Soma intervalo\bin\Debug\net9.0\Soma intervalo.deps.json
+C:\Users\tarde.cetafest\source\repos\pares\Soma intervalo\bin\Debug\net9.0\Soma intervalo.runtimeconfig.json
+C:\Users\tarde.cetafest\source\repos\pares\Soma intervalo\bin\Debug\net9.0\Soma intervalo.dll
+C:\Users\tarde.cetafest\source\repos\pares\Soma intervalo\bin\Debug\net9.0\Soma intervalo.pdb
+C:\Users\tarde.cetafest\source\repos\pares\Soma intervalo\obj\Debug\net9.0\Soma intervalo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tarde.cetafest\source\repos\pares\Soma intervalo\obj\Debug\net9.0\Soma intervalo.AssemblyInfoInputs.cache
+C:\Users\tarde.cetafest\source\repos\pares\Soma intervalo\obj\Debug\net9.0\Soma intervalo.AssemblyInfo.cs
+C:\Users\tarde.cetafest\source\repos\pares\Soma intervalo\obj\Debug\net9.0\Soma intervalo.csproj.CoreCompileInputs.cache
+C:\Users\tarde.cetafest\source\repos\pares\Soma intervalo\obj\Debug\net9.0\Soma intervalo.dll
+C:\Users\tarde.cetafest\source\repos\pares\Soma intervalo\obj\Debug\net9.0\refint\Soma intervalo.dll
+C:\Users\tarde.cetafest\source\repos\pares\Soma intervalo\obj\Debug\net9.0\Soma intervalo.pdb
+C:\Users\tarde.cetafest\source\repos\pares\Soma intervalo\obj\Debug\net9.0\Soma intervalo.genruntimeconfig.cache
+C:\Users\tarde.cetafest\source\repos\pares\Soma intervalo\obj\Debug\net9.0\ref\Soma intervalo.dll
